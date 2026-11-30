@@ -6,42 +6,42 @@
     <description>Menyinformation för skolan</description>
     <language>sv</language>
     <copyright>© Skara kommun</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 04:10:11 Z</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:11:25 Z</lastBuildDate>
     <a10:id>matsedel-vecka</a10:id>
     <item>
-      <guid isPermaLink="false">18a34499-edc3-4f8a-b52b-4cf3b202dc21</guid>
+      <guid isPermaLink="false">dc744e0e-15e6-487c-afe6-ec7247487a15</guid>
       <link>https://www.skara.se/forskolaskolaochutbildning/matiskolaochforskola/</link>
-      <title>Måndag - Vecka 48</title>
-      <description>&lt;![CDATA[Vad köket erbjuder]]&gt;</description>
-      <a10:updated>2026-11-23T00:00:00Z</a10:updated>
+      <title>Måndag - Vecka 49</title>
+      <description>&lt;![CDATA[Spagetti och köttfärssås, &lt;br/&gt;Vegetariskt; Spagetti och köttfärssås med linser]]&gt;</description>
+      <a10:updated>2026-11-30T00:00:00Z</a10:updated>
     </item>
     <item>
-      <guid isPermaLink="false">fee5711d-d325-44c8-8d31-0aaa0ebaa022</guid>
+      <guid isPermaLink="false">14dd6124-8c50-45d4-9cea-e64e5c9efd47</guid>
       <link>https://www.skara.se/forskolaskolaochutbildning/matiskolaochforskola/</link>
-      <title>Tisdag - Vecka 48</title>
-      <description>&lt;![CDATA[Panerad fisk serveras med kall dillsås och kokt potatisVegetariskt; Panerad zuccini med linser och ost serveras med kokt potatis och kall dillsås]]&gt;</description>
-      <a10:updated>2026-11-24T00:00:00Z</a10:updated>
+      <title>Tisdag - Vecka 49</title>
+      <description>&lt;![CDATA[Egenpanerad fisk serveras med remouladsås och kokt potatisVegetariskt; Gröna ärtmedaljonger med dill serveras med remouladsås, kokt potatis]]&gt;</description>
+      <a10:updated>2026-12-01T00:00:00Z</a10:updated>
     </item>
     <item>
-      <guid isPermaLink="false">b236ddc4-f9a1-4952-bcaf-ee1e0112128a</guid>
+      <guid isPermaLink="false">2d9444f6-a413-4699-895d-c5899e0fba02</guid>
       <link>https://www.skara.se/forskolaskolaochutbildning/matiskolaochforskola/</link>
-      <title>Onsdag - Vecka 48</title>
-      <description>&lt;![CDATA[Gulaschsoppa serveras med smörgåsVegetariskt; Gulaschsoppa på grönt vis serveras med smörgås]]&gt;</description>
-      <a10:updated>2026-11-25T00:00:00Z</a10:updated>
+      <title>Onsdag - Vecka 49</title>
+      <description>&lt;![CDATA[Kålpudding serveras med kokt potatis och brunsås Vegetariskt; Kålpudding på vegfärs serveras med kokt potatis och sås]]&gt;</description>
+      <a10:updated>2026-12-02T00:00:00Z</a10:updated>
     </item>
     <item>
-      <guid isPermaLink="false">b5aba5c0-4e4b-4f7f-a9b0-6cb3da9ab7e5</guid>
+      <guid isPermaLink="false">445ffddb-6e41-41fe-9d74-18633093041e</guid>
       <link>https://www.skara.se/forskolaskolaochutbildning/matiskolaochforskola/</link>
-      <title>Torsdag - Vecka 48</title>
-      <description>&lt;![CDATA[Köttbullar serveras med makaroner Vegetariskt; Falafel serveras med makaroner]]&gt;</description>
-      <a10:updated>2026-11-26T00:00:00Z</a10:updated>
+      <title>Torsdag - Vecka 49</title>
+      <description>&lt;![CDATA[Krämig tomatsoppa med risoni serveras med bön spread och smörgås]]&gt;</description>
+      <a10:updated>2026-12-03T00:00:00Z</a10:updated>
     </item>
     <item>
-      <guid isPermaLink="false">7ffb42ac-7d20-4c23-9560-fad32f19da60</guid>
+      <guid isPermaLink="false">480fb868-300d-4ddf-a4ef-3093b714abc5</guid>
       <link>https://www.skara.se/forskolaskolaochutbildning/matiskolaochforskola/</link>
-      <title>Fredag - Vecka 48</title>
-      <description>&lt;![CDATA[Flygande Jakob serveras med havreris Vegetariskt; Höstgryta på rotfrukter och bönor serveras med havreris]]&gt;</description>
-      <a10:updated>2026-11-27T00:00:00Z</a10:updated>
+      <title>Fredag - Vecka 49</title>
+      <description>&lt;![CDATA[Våra egna kycklingnuggets med solrossås Satay serveras med rostad potatis Vegetariskt; Green nuggets serveras med Sataysås på solrosfrö samt rostad potatis]]&gt;</description>
+      <a10:updated>2026-12-04T00:00:00Z</a10:updated>
     </item>
   </channel>
 </rss>
