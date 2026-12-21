@@ -6,42 +6,28 @@
     <description>Menyinformation för skolan</description>
     <language>sv</language>
     <copyright>© Skara kommun</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 04:08:57 Z</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:09:56 Z</lastBuildDate>
     <a10:id>matsedel-vecka</a10:id>
     <item>
-      <guid isPermaLink="false">b033df55-b71c-4bac-bda5-80ee566d5ef9</guid>
+      <guid isPermaLink="false">2dfde20b-fb6b-4de2-bec6-bf286fead340</guid>
       <link>https://www.skara.se/forskolaskolaochutbildning/matiskolaochforskola/</link>
-      <title>Måndag - Vecka 51</title>
-      <description>&lt;![CDATA[Kycklinggryta med curry och grönsaker serveras med bulgurVegetariskt; Blomkålsgryta med kikärtor och curry serveras med bulgur]]&gt;</description>
-      <a10:updated>2026-12-14T00:00:00Z</a10:updated>
+      <title>Måndag - Vecka 52</title>
+      <description>&lt;![CDATA[Färsrätt från köket serveras med tillbehör]]&gt;</description>
+      <a10:updated>2026-12-21T00:00:00Z</a10:updated>
     </item>
     <item>
-      <guid isPermaLink="false">b753725b-b3fc-462f-afc4-bae47667498e</guid>
+      <guid isPermaLink="false">6af27815-b8d6-4cfe-9f6b-3e0f652e92c5</guid>
       <link>https://www.skara.se/forskolaskolaochutbildning/matiskolaochforskola/</link>
-      <title>Tisdag - Vecka 51</title>
-      <description>&lt;![CDATA[Egenpanerad fisk serveras med kall citronsås och kokt potatisVegetariskt; Selleristicks serveras med kall citronsås och kokt potatis]]&gt;</description>
-      <a10:updated>2026-12-15T00:00:00Z</a10:updated>
+      <title>Tisdag - Vecka 52</title>
+      <description>&lt;![CDATA[Panerad fisk serveras med kall sås samt kokt potatis, &lt;br/&gt;Vegetariskt; Greenburger serveras med kall sås samt kokt potatis]]&gt;</description>
+      <a10:updated>2026-12-22T00:00:00Z</a10:updated>
     </item>
     <item>
-      <guid isPermaLink="false">542d38dc-243d-4b0e-ac1d-429280104d07</guid>
+      <guid isPermaLink="false">57cc661a-8ec5-4d1b-b62d-128fb2e16514</guid>
       <link>https://www.skara.se/forskolaskolaochutbildning/matiskolaochforskola/</link>
-      <title>Onsdag - Vecka 51</title>
-      <description>&lt;![CDATA[Julbord]]&gt;</description>
-      <a10:updated>2026-12-16T00:00:00Z</a10:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">b5ec024f-b38f-4c1e-a76f-8929b15a3f14</guid>
-      <link>https://www.skara.se/forskolaskolaochutbildning/matiskolaochforskola/</link>
-      <title>Torsdag - Vecka 51</title>
-      <description>&lt;![CDATA[Vad köket erbjuder]]&gt;</description>
-      <a10:updated>2026-12-17T00:00:00Z</a10:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">50ede3a6-e160-41da-b115-146dd59e07e4</guid>
-      <link>https://www.skara.se/forskolaskolaochutbildning/matiskolaochforskola/</link>
-      <title>Fredag - Vecka 51</title>
-      <description>&lt;![CDATA[Risgrynsgröt serveras med smörgås]]&gt;</description>
-      <a10:updated>2026-12-18T00:00:00Z</a10:updated>
+      <title>Onsdag - Vecka 52</title>
+      <description>&lt;![CDATA[Husets pizza]]&gt;</description>
+      <a10:updated>2026-12-23T00:00:00Z</a10:updated>
     </item>
   </channel>
 </rss>
